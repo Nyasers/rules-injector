@@ -84,7 +84,7 @@ jobs:
       # 装 @rspack/core + archiver 两个 devDependency（构建契约）；npm run pack =
       # rspack bundle（build.mjs）→ archiver 打包（pack.mjs）两步；交付物零依赖由
       # 固定清单 PACKAGE_FILES 保证（package.json/lock/node_modules 不进包，lib/ 内联）
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version-file: .nvmrc
           cache: npm
@@ -135,7 +135,7 @@ jobs:
 
       # 构建工具链统一 Node：verify 脚本 scripts/verify-zip.mjs 为纯 Node 标准库实现，
       # setup-node 提供 node 运行时（版本与 build 一致，node-version-file .nvmrc）
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version-file: .nvmrc
 
